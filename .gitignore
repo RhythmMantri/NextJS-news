@@ -7,7 +7,7 @@ backend/node_modules/
 
 # Next.js build files
 .next/
-
+data.db
 # macOS files
 .DS_Store
 __MACOSX/
